@@ -1,6 +1,6 @@
 # Política de Privacidade — TecJustiça PJe (Análise de Processos)
 
-**Última atualização: 23 de novembro de 2026**
+**Última atualização: 1º de dezembro de 2026**
 
 A extensão **TecJustiça PJe — Análise de Processos** ("a extensão") adiciona um painel de chat
 com IA à tela de autos digitais do PJe (Processo Judicial Eletrônico). Esta política
@@ -295,7 +295,9 @@ diz o modelo em uso.
   "a fila de analisar" sem o nome exato;
   quantidades; **números de processos** (os sigilosos inclusive, marcados) e, quando ele olha o que há
   numa fila ou etiqueta, os **dados que o painel do PJe já mostra** de cada um (assunto, classe,
-  tarefa, etiquetas, prioridade, data de chegada e último movimento — **nunca as partes**); se uma
+  tarefa, etiquetas, prioridade, data de chegada e último movimento — **nunca as partes**) e, desde a
+  versão 0.88.0, a **data de distribuição** de cada um sempre que ela já é conhecida: a que o Painel
+  conferiu, ou a que a extensão lê no PJe processo a processo quando você pede os processos por ela; se uma
   fila anda em lote e as **saídas** dela; quando você pergunta pela **pauta de audiências** (desde a
   versão 0.77.0), a **data, a hora e o tipo** de cada audiência marcada no período e o **nome e a
   qualificação das partes** de cada uma — **nunca os documentos delas** (CPF, CNPJ, RG), que o PJe
